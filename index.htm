@@ -1559,7 +1559,7 @@ TMX.wakeLock_set= function(flag) { //on, off, click-evt (toggle)
       TMXu.classEl(tmx.wakeLock_EL, "on", true);
 
     	tmx.wakeLock_OBJ.addEventListener("release", () => {
-        TMX.sound_play("knoc");
+        TMX.sound_play("clik");
     		tmx.wakeLock_OBJ= undefined; //clear global
         TMXu.classEl(tmx.wakeLock_EL, "on", false);
     	});
