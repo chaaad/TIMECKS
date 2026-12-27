@@ -58,7 +58,7 @@ TMX.registerHOOK("alarmNameClick", function(targ_el) { //hook fn from main page
     var lgid= tid.split("-")[0];
     var tname= targ_el.closest("div.alarmName").querySelector("i").textContent; //tree up then down
     //div.alarmName will contain 2 <i>, 1st will be teamname, 2nd will be tid with <i class="PC_tid">
-    jm.alert(`PennantChase<br>lg${lgid} <b>${tname}</b> <a href="https://www.pennantchase.com/lgTeamLineup.aspx?tid=${tid}&lgid=${lgid}" target="_blank">Lineup</a>`);
+    jm.alert(`PennantChase<br>lg${lgid} <b>${tname}</b> <a href="https://www.pennantchase.com/lgTeamLineup.aspx?tid=${tid}&lgid=${lgid}" target="_blank">Lineup 🌐</a>`);
 
     return true; //prevent default
   }
